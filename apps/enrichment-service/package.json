@@ -1,0 +1,17 @@
+{
+  "name": "enrichment-service",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@streamforge/shared": "*",
+    "axios": "^1.6.8",
+    "axios-retry": "^4.1.0",
+    "fastify": "^5.8.5",
+    "pino": "^8.20.0",
+    "pino-pretty": "^11.0.0",
+    "prom-client": "^15.1.2"
+  }
+}
